@@ -3,6 +3,17 @@
     <string name="app_name">Surya-Shakti</string>
     <string name="dashboard">Dashboard</string>
     <string name="generation_log">Generation Log</string>
-    <string name="savings_report">Savings Report</string>
-    <string name="tips">Tips</string>
+    <string name="savings_report">Energy Analytics</string>
+    <string name="tips">Solar Tips</string>
+    <string name="net_savings">💰 Net Savings</string>
+    <string name="green_energy_independence">Green Energy Independence</string>
+    <string name="solar_generated_kwh">Solar Generated (kWh)</string>
+    <string name="consumed_kwh">Consumed (kWh)</string>
+    <string name="battery_level">Battery Level (0-100%)</string>
+    <string name="save_todays_log">✅ Save Today\'s Log</string>
+    <string name="calc_meter">Calculate from Meter Readings</string>
+    <string name="enter_kwh_directly">Enter kWh Directly</string>
+    <string name="prev_meter">Previous Meter Reading</string>
+    <string name="curr_meter">Current Meter Reading</string>
+    <string name="logo_desc">Surya-Shakti Logo</string>
 </resources>

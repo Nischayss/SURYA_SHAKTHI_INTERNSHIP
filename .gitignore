@@ -1,31 +1,39 @@
-# Gradle files
+# --- Android / Kotlin Standard GitIgnore ---
+
+# Gradle Files
 .gradle/
 build/
+*/build/
 
-# Local configuration files
+# Local Configuration (Crucial to ignore)
 local.properties
+.DS_Store
 
-# Android Studio / IntelliJ files
-.idea/workspace.xml
-.idea/tasks.xml
-.idea/gradle.xml
-.idea/assetWizardSettings.xml
-.idea/dictionaries
-.idea/libraries
-.idea/caches
-.idea/modules.xml
-.idea/deploymentTargetDropDown.xml
+# Android Studio / IntelliJ IDEA
+.idea/
 *.iml
 *.iws
 *.ipr
 out/
+.navigation/
 
-# Generated files
+# Built Artifacts
+*.apk
+*.ap_
+*.aab
+*.dex
+
+# Generated Files
 captures/
 .externalNativeBuild/
 .cxx/
+*.tmp
+*.temp
 
-# Secrets & Keystores (IMPORTANT)
+# KSP / Kapt Generated (Usually inside build/ but kept for safety)
+**/generated/
+
+# Keystores & Secrets (Safety first!)
 *.jks
 *.keystore
 *.p12
@@ -34,25 +42,15 @@ signing.properties
 key.properties
 .env
 
-# Built artifacts
-*.apk
-*.aab
-*.ap_
+# Logs
+*.log
 
-# System files
-.DS_Store
+# Windows System Files
 Thumbs.db
 desktop.ini
 
-# Gradle Wrapper (Keep the jar and properties)
+# Keep the Gradle Wrapper (Necessary for others to build your project)
 !gradle/wrapper/gradle-wrapper.jar
 !gradle/wrapper/gradle-wrapper.properties
-
-# Log files
-*.log
-
-# Others
-.navigation/
-test-output/
-*.tmp
-*.temp
+!gradlew
+!gradlew.bat
